@@ -53,5 +53,5 @@ func move(query: Query<Graphic<SKNode>>) {
 }
 ```
 
-> [!NOTE]
+> [!TIP]
 > `SKSpriteNode.size` のような固有のプロパティを使用する場合は `Graphic<SKSpriteNode>` でクエリします。
