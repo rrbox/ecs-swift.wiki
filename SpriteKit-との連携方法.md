@@ -18,6 +18,7 @@ import ECS_Graphic
 
 class Scene: SKScene {
     weak var world: World!
+    
     override func didMove(to view: SKView) {
         self.world = World()
            .addResource(SceneResource(self))
@@ -28,3 +29,29 @@ class Scene: SKScene {
     }
 }
 ```
+
+グラフィックを追加する場合は以下のようなシステムを作成します:
+
+```swift
+import SpriteKit
+import ECS
+import ECS_Graphic
+
+func spawnRectangle(commands: Command) {
+    commands.spawn()
+        .setGraphic(SKSpriteNode(color: .white, size: CGSize(width: 32, height: 32)))
+}
+```
+
+Entity に紐づらけられたグラフィックを操作する場合は以下のようなシステムを作成します:
+
+```swift
+func move(query: Query<Graphic<SKNode>>) {
+    query.update { _, node in
+        node.position.x += 1
+    }
+}
+```
+
+> [!NOTE]
+> `SKSpriteNode.size` のような固有のプロパティを使用する場合は `Graphic<SKSpriteNode>` でクエリします。
