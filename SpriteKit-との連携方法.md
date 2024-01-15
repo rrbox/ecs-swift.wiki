@@ -37,7 +37,7 @@ import SpriteKit
 import ECS
 import ECS_Graphic
 
-func spawnRectangle(commands: Command) {
+func spawnRectangle(commands: Commands) {
     commands.spawn()
         .setGraphic(SKSpriteNode(color: .white, size: CGSize(width: 32, height: 32)))
 }
