@@ -1,4 +1,4 @@
-## Bevy ECS の劣化版としての `ecs-swuft`
+## Bevy ECS の劣化版としての `ecs-swift`
 
 `ecs-swift` の API 設計は Bevy ECS を参考にしています。
 
