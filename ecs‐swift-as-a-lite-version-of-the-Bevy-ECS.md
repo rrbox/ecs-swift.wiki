@@ -1,6 +1,4 @@
-工事中です。
-
-## 概要だけ置いておきます。
+## Bevy ECS の劣化版としての `ecs-swuft`
 
 `ecs-swift` の API 設計は Bevy ECS を参考にしています。
 
