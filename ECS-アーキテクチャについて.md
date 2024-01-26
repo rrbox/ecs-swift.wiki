@@ -21,7 +21,7 @@ Component に属するデータは、ゲーム内に一括で管理されます�
 まとめです
 
 - Component は「データ」である
-- `ecs-swift` では `protocol Component` を実装して定義できる
+- `ecs-swift` では `protocol Component` を実装して定義できる（構造体、クラス、列挙体など、なんでも Component にできるはずです）
 
 ### System
 
