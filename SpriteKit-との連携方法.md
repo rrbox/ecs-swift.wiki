@@ -21,7 +21,7 @@ class Scene: SKScene {
     
     override func didMove(to view: SKView) {
         self.world = World()
-           .addResource(SceneResource(self))
+           .addResource(SceneResource(self)) // add
     }
     
     override func update(_ currentTime: TimeInterval) {
