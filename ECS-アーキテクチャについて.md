@@ -4,9 +4,11 @@
 
 ECS はゲーム開発のアーキテクチャのひとつで、ゲーム内の要素を Entity, Component, System の3種類に分けて考えるというものです。
 
-- Entity はゲーム内に存在する「物」を表現します。
-- Component は Entity に紐づけられた「データ」です。
-- System はゲームの「ふるまい」です。
+> [!IMPORTANT]
+> - Entity はゲーム内に存在する「物」を表現します。
+> - Component は Entity に紐づけられた「データ」です。
+> - System はゲームの「ふるまい」です。
+
 
 ### Entity
 
