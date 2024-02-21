@@ -6,7 +6,7 @@
 struct Entity
 ```
 
-`Entity`は直接インスタンス化できません。`Commands`型のインスタンスから生成します。
+`Entity`は直接インスタンス化できません。`Commands`型のインスタンスから生成し、`World`内で完全に管理されます。
 
 ```swift
 let entity: Entity = commands.spawn().id()
