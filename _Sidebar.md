@@ -41,7 +41,7 @@
 
 #### [[SpriteKit との連携方法]]
 #### [[ecs‐swift as a degraded version of the Bevy ECS]]
-#### [今後の方針]]
+#### [[今後の方針]]
 
 </details>
 </h2>
