@@ -11,7 +11,14 @@
 <details>
 <summary>API Guides</summary>
 
+- **[[Entity]]**
+- **[[Component]]**
 - **[[System]]**
+- **[[Commands]]**
+- **[[Query]]**
+- **[[Resource]]**
+- **[[Event]]**
+- **[[State]]**
 
 </details>
 
