@@ -1,5 +1,6 @@
 [[HOME]]
 
+<h2>
 <details>
 <summary>スタートガイド</summary>
 
@@ -7,6 +8,7 @@
 - **[[基本的な使い方]]**
 
 </details>
+</h2>
 
 <details>
 <summary>API Guides</summary>
