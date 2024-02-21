@@ -8,7 +8,7 @@ entity に関する情報を少し深めに書いていきます。
 struct Entity
 ```
 
-`Entity` は直接インスタンス化できません。Commands から生成します。
+`Entity` は直接インスタンス化できません。`Commands`型のインスタンスから生成します。
 
 ```swift
 let entity: Entity = commands.spawn()
