@@ -1,4 +1,4 @@
-[[HOME]]
+## [[HOME]]
 
 <h2>
 <details>
@@ -26,13 +26,16 @@
 </details>
 </h2>
 
+<h2>
 <details>
 <summary>READMEs</summary>
 
 - **[[v0.1.0 README]]**
 
 </details>
+</h2>
 
+<h2>
 <details>
 <summary>Tips</summary>
 
@@ -41,3 +44,4 @@
 - **[[今後の方針]]**
 
 </details>
+</h2>
