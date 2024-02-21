@@ -9,16 +9,16 @@
 </details>
 
 <details>
-<summary>READMEs</summary>
+<summary>API Guides</summary>
 
-- **[[v0.1.0 README]]**
+- **[[API Guides]]**
 
 </details>
 
 <details>
-<summary>API Guides</summary>
+<summary>READMEs</summary>
 
-- **[[API Guides]]**
+- **[[v0.1.0 README]]**
 
 </details>
 
