@@ -11,5 +11,5 @@ struct Entity
 `Entity`は直接インスタンス化できません。`Commands`型のインスタンスから生成します。
 
 ```swift
-let entity: Entity = commands.spawn()
+let entity: Entity = commands.spawn().id()
 ```
