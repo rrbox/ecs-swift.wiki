@@ -16,7 +16,7 @@
 </details>
 
 <details>
-<summary>READMEs</summary>
+<summary>API Guides</summary>
 
 - **[[API Guides]]**
 
