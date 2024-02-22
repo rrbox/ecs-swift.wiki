@@ -1,8 +1,7 @@
 ## [[HOME]]
 
-<h2>
 <details>
-<summary>スタートガイド</summary>
+<summary><h2>スタートガイド</h2</summary>
 
 >
 > [[ECS アーキテクチャについて]]
@@ -11,7 +10,6 @@
 >
 
 </details>
-</h2>
 
 <details>
 <summary><h2>API Guides</h2></summary>
