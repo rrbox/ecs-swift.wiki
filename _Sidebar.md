@@ -1,7 +1,7 @@
 ## [[HOME]]
 
 <details>
-<summary><h2>スタートガイド</h2></summary>
+<summary><b>スタートガイド</b></summary>
 
 >
 > **[[ECS アーキテクチャについて]]**
@@ -12,7 +12,7 @@
 </details>
 
 <details>
-<summary><h2>API Guides</h2></summary>
+<summary><b>API Guides</b></summary>
 
 >
 > **[[Entity]]**
@@ -36,7 +36,7 @@
 </h2>
 
 <details>
-<summary><h2>READMEs</h2></summary>
+<summary><b>READMEs</b></summary>
 
 >
 > **[[v0.1.0 README]]**
@@ -45,7 +45,7 @@
 </details>
 
 <details>
-<summary><h2>Tips</h2></summary>
+<summary><b>Tips</b></summary>
 
 >
 > **[[SpriteKit との連携方法]]**
