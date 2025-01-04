@@ -1,12 +1,12 @@
-`swift-ecs`では、`Entity`型のインスタンスを ECS における Entity として扱います。
+In `swift-ecs`, instances of the `Entity` type are treated as Entities in the ECS.
 
-`Entity`は Swift の構造体によって定義され、値型の特徴を持ちます。
+`Entity`s are defined using Swift structs, inheriting the characteristics of value types.
 
 ```swift
 struct Entity
 ```
 
-`Entity`は直接インスタンス化できません。`Commands`型のインスタンスから生成し、`World`内で完全に管理されます。
+The `Entity` type cannot be instantiated directly. Instead, it is created through an instance of the `Commands` type and is fully managed within the `World`.
 
 ```swift
 func createEntity(commands: Commands) {
