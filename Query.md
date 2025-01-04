@@ -55,3 +55,11 @@ func exampleSystemWithMore(query: Query10<ComponentA, ComponentB, ComponentC, Co
     // Supports up to 10 generic parameters
 }
 ```
+
+
+---
+
+rrbox note
+
+- `Filtered<Query, Condition>` クラスについても説明したい
+- そういえば Query のデータにアクセスする方法（`update` メソッドと `components` メソッド）について書き忘れたな...（覚えていたら書きますmm）
