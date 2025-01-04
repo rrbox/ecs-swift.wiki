@@ -52,6 +52,10 @@ public final class Query2<T1: Component, T2: Component> {
 }
 ```
 
+> [!TIPS]
+>
+> `Query2` 以降のクラスは、Swift Macros によって自動生成されています。直接コードベースに定義はありません。
+
 ## 使用方法
 
 ### システム関数への引数として利用
