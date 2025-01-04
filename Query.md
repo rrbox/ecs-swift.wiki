@@ -70,8 +70,8 @@ func exampleSystem(query: Query<Position>) {
     // クエリを使用してシステムロジックを実行
 }
 
-/// 例: 複数のコンポーネントを扱うシステム関数
-func exampleSystemWithMultiple(query: Query2<Position, Velocity>) {
-    // クエリを使用してシステムロジックを実行
+func exampleSystemWithMore(query: Query10<ComponentA, ComponentB, ComponentC, ComponentD, ComponentE, ComponentF, ComponentG, ComponentH, ComponentI, ComponentJ>) {
+    // 最大 10 個の型パラメータに対応
 }
+
 ```
