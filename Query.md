@@ -18,7 +18,7 @@ Features of Queries
 
 ---
 
-概要
+## 概要
 
 Query クラス群は、システムの柔軟なデータクエリ機能を提供するためのクラスセットです。このクラス群は以下の特徴を持っています。
 
@@ -26,3 +26,48 @@ Query クラス群は、システムの柔軟なデータクエリ機能を提�
 - サブクラス化できない: 各クラスは final 修飾子が付与されており、継承できません。
 - 型安全性を提供: 型パラメータに Component プロトコルに準拠した型を指定する必要があります。
 - 柔軟な構造: パラメータ数に応じて Query2, Query3 といったクラスが用意されており、最大で 10 個の型パラメータをサポートします。
+
+## クラス設計
+
+1. Query クラスの構造
+
+```swift
+public final class Query<T: Component> {
+    private init() {
+    
+    }
+}
+```
+
+2. Query2 以降のクラス構造
+
+複数の型パラメータに対応するため、Query2, Query3 といったクラスが用意されています。これにより、柔軟に複数のデータ型をクエリで扱うことができます。
+
+```swift
+/// 2 つの `Component` 型を対象とするクエリ。
+public final class Query2<T1: Component, T2: Component> {
+    private init() {
+        // インスタンス化を防ぐための private コンストラクタ
+    }
+}
+```
+
+## 使用方法
+
+### システム関数への引数として利用
+
+Query クラスは直接インスタンス化されないため、通常はシステム側でインスタンスが生成され、以下のように使用されます。
+
+例: System 関数での使用
+
+```swift
+/// 例: `Position` コンポーネントに基づくクエリを使用するシステム関数
+func exampleSystem(query: Query<Position>) {
+    // クエリを使用してシステムロジックを実行
+}
+
+/// 例: 複数のコンポーネントを扱うシステム関数
+func exampleSystemWithMultiple(query: Query2<Position, Velocity>) {
+    // クエリを使用してシステムロジックを実行
+}
+```
