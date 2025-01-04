@@ -18,60 +18,60 @@ Features of Queries
 
 ---
 
-## 概要
+## Overview
 
-Query クラス群は、システムの柔軟なデータクエリ機能を提供するためのクラスセットです。このクラス群は以下の特徴を持っています。
+The `Query` class group provides a flexible data query framework for the system. It has the following characteristics:
 
-- 直接インスタンス化できない: コンストラクタは private で定義されています。
-- サブクラス化できない: 各クラスは final 修飾子が付与されており、継承できません。
-- 型安全性を提供: 型パラメータに Component プロトコルに準拠した型を指定する必要があります。
-- 柔軟な構造: パラメータ数に応じて Query2, Query3 といったクラスが用意されており、最大で 10 個の型パラメータをサポートします。
+- Cannot be instantiated directly: The constructor is defined as private.
+- Cannot be subclassed: Each class is marked with the final modifier, preventing inheritance.
+- Type safety: Generic parameters must conform to the Component protocol.
+- Flexible structure: Classes like `Query2` and `Query3` are available for handling multiple generic parameters, supporting up to 10 generic parameters.
 
-## クラス設計
+## Class Design
 
-1. Query クラスの構造
+### 1. Query Class Structure
 
 ```swift
 public final class Query<T: Component> {
     private init() {
-    
+        // Prevents direct instantiation
     }
 }
 ```
 
-2. Query2 以降のクラス構造
+### 2. Structure of Query2 and Beyond
 
-複数の型パラメータに対応するため、Query2, Query3 といったクラスが用意されています。これにより、柔軟に複数のデータ型をクエリで扱うことができます。
+To support multiple generic parameters, classes like `Query2` and `Query3` are provided. This allows queries to handle multiple data types flexibly.
 
 ```swift
-/// 2 つの `Component` 型を対象とするクエリ。
+/// A query for two `Component` types.
 public final class Query2<T1: Component, T2: Component> {
     private init() {
-        // インスタンス化を防ぐための private コンストラクタ
+        // Prevents direct instantiation
     }
 }
 ```
 
 > [!TIP]
 >
-> `Query2` 以降のクラスは、Swift Macros によって自動生成されています。直接コードベースに定義はありません。
+> Classes such as Query2 and beyond are auto-generated using Swift Macros. They are not directly defined in the codebase.
 
-## 使用方法
+## Usage
 
-### システム関数への引数として利用
+### Using as Parameters in System Functions
 
-Query クラスは直接インスタンス化されないため、通常はシステム側でインスタンスが生成され、以下のように使用されます。
+Since `Query` classes cannot be instantiated directly, they are typically instantiated by the system and passed as parameters to functions as shown below:
 
-例: System 関数での使用
+Example: Using in System Functions
 
 ```swift
-/// 例: `Position` コンポーネントに基づくクエリを使用するシステム関数
+/// Example: A system function using a query for the `Position` component.
 func exampleSystem(query: Query<Position>) {
-    // クエリを使用してシステムロジックを実行
+    // Use the query to perform system logic
 }
 
+/// Example: A system function handling up to 10 components.
 func exampleSystemWithMore(query: Query10<ComponentA, ComponentB, ComponentC, ComponentD, ComponentE, ComponentF, ComponentG, ComponentH, ComponentI, ComponentJ>) {
-    // 最大 10 個の型パラメータに対応
+    // Supports up to 10 generic parameters
 }
-
 ```
