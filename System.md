@@ -3,7 +3,7 @@
 A System is defined as a pure function.
 
 ```swift
-func mySystem(
+func yourSystem(
     commands: Commands,
     position: Query2<Entity, Position>,
     love: Query3<Heart, Memories, Trust>
@@ -16,7 +16,7 @@ Then, simply connect this function to the World. Once connected, it will automat
 
 ```swift
 let world = World()
-    .addSystem(.update, mySystem(commands:position:love:))
+    .addSystem(.update, yourSystem(commands:position:love:))
 
 world.setupWorld()
 
