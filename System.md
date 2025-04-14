@@ -1,8 +1,6 @@
-system に関する情報を少し深めに書いていきます。
+## Usage
 
-## 使い方
-
-System は純粋な関数として定義します。
+A System is defined as a pure function.
 
 ```swift
 func mySystem(
@@ -10,11 +8,11 @@ func mySystem(
     position: Query2<Entity, Position>,
     love: Query3<Heart, Memories, Trust>
 ) {
-    // あなたの素敵な処理
+    // Your wonderful logic here
 }
 ```
 
-あとはこの関数を World に接続すると、`World/update(_:)` の実行に合わせて勝手に動いてくれるようになります！
+Then, simply connect this function to the World. Once connected, it will automatically run whenever World/update(_:) is called!
 
 ```swift
 let world = World()
