@@ -23,6 +23,5 @@ world.setupWorld()
 world.update(-1) // first frame (start up)
 world.update(0) // love!
 world.update(1) // love!
-world.update(2) // love!
-world.update(3) // love!
+...
 ```
