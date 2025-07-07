@@ -35,6 +35,20 @@
 </details>
 </h2>
 
+</details>
+
+<details>
+<summary><b>Plugins API Guides</b></summary>
+
+>
+> **[[Graphic]]**
+>
+> **[[Scene]]**
+>
+
+</details>
+</h2>
+
 <details>
 <summary><b>READMEs</b></summary>
 
